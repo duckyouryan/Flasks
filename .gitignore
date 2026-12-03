@@ -1,0 +1,7 @@
+.theos
+.crush
+.tmp
+dist
+packages
+.DS_Store
+._DS_Store

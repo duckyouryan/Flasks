@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="tube-left">
+      <path d="M 156 126 H 220 V 354 A 32 32 0 0 1 156 354 Z" />
+    </clipPath>
+    <clipPath id="tube-right">
+      <path d="M 292 126 H 356 V 354 A 32 32 0 0 1 292 354 Z" />
+    </clipPath>
+  </defs>
+
+  <rect width="512" height="512" fill="#191919" />
+
+  <g clip-path="url(#tube-left)">
+    <rect x="150" y="156" width="76" height="58" fill="#FF3B30" />
+    <rect x="150" y="214" width="76" height="58" fill="#007AFF" />
+    <rect x="150" y="272" width="76" height="58" fill="#34C759" />
+    <rect x="150" y="330" width="76" height="62" fill="#FFCC00" />
+  </g>
+  <rect x="148" y="114" width="80" height="12" rx="6" fill="none" stroke="#E5E5EA" stroke-width="8" />
+  <path d="M 156 126 H 220 V 354 A 32 32 0 0 1 156 354 Z" fill="none" stroke="#E5E5EA" stroke-width="8" />
+
+  <g clip-path="url(#tube-right)">
+    <rect x="286" y="156" width="76" height="58" fill="#AF52DE" />
+    <rect x="286" y="214" width="76" height="58" fill="#FF9500" />
+    <rect x="286" y="272" width="76" height="58" fill="#5AC8FA" />
+    <rect x="286" y="330" width="76" height="62" fill="#FF2D55" />
+  </g>
+  <rect x="284" y="114" width="80" height="12" rx="6" fill="none" stroke="#E5E5EA" stroke-width="8" />
+  <path d="M 292 126 H 356 V 354 A 32 32 0 0 1 292 354 Z" fill="none" stroke="#E5E5EA" stroke-width="8" />
+</svg>
